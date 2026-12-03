@@ -1,0 +1,5 @@
+# Entorno de Python creado por PULPRO.bat
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
